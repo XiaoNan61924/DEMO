@@ -1,0 +1,9 @@
+# 数据资料（不上传）
+data/
+
+# PlatformIO 编译产物
+.pio/
+
+# 系统文件
+.DS_Store
+Thumbs.db
